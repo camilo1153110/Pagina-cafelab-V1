@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CafeLab Colombia | PRAE IEM Montessori - Sede San Francisco, Pitalito Huila</title>
+  <meta name="description" content="Sitio oficial de CafeLab Colombia, Proyecto Ambiental Escolar (PRAE) de la Institución Educativa Municipal Montessori de Pitalito, Huila. Investigación, economía circular y educación ambiental.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. TOP BAR & MAIN HEADER
+       ========================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info-list">
+        <div class="top-info-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span>Vereda San Francisco, Pitalito, Huila, Colombia</span>
+        </div>
+        <div class="top-info-item">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>cafelab@iemmontessori.edu.co</span>
+        </div>
+        <div class="top-info-item">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span>+57 (608) 836 2040 | Linea Admisiones: +57 312 458 9801</span>
+        </div>
+      </div>
+      <div class="top-links">
+        <a href="#pqrs" class="top-link-btn">
+          <span>Ventanilla PQRS</span> &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header-main">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-badge-icon">CL</div>
+        <div class="logo-text-wrapper">
+          <span class="logo-title">CafeLab Colombia</span>
+          <span class="logo-subtitle">PRAE • IEM Montessori Pitalito</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="#mision-vision" class="nav-link">Misión y Visión</a>
+        <a href="#simbolos" class="nav-link">Símbolos</a>
+        <a href="#tecnologias" class="nav-link">Tecnologías</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#noticias" class="nav-link">Noticias</a>
+        <a href="#documentos" class="nav-link">Documentos</a>
+        <a href="#contacto" class="nav-btn-highlight">Contáctenos</a>
+      </nav>
+
+      <button class="hamburger-toggle" id="hamburgerToggle" aria-label="Abrir menú de navegación">
+        <div class="hamburger-icon">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-nav-drawer" id="mobileNavDrawer">
+    <div style="margin-bottom: 2rem;">
+      <div class="logo-title" style="font-size: 1.4rem;">CafeLab Colombia</div>
+      <div class="logo-subtitle">Sede San Francisco - Pitalito</div>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#trayectoria" class="mobile-nav-link">Trayectoria</a></li>
+      <li><a href="#mision-vision" class="mobile-nav-link">Misión y Visión</a></li>
+      <li><a href="#simbolos" class="mobile-nav-link">Símbolos</a></li>
+      <li><a href="#tecnologias" class="mobile-nav-link">Tecnologías e Innovación</a></li>
+      <li><a href="#proyectos" class="mobile-nav-link">Proyectos Estudiantiles</a></li>
+      <li><a href="#noticias" class="mobile-nav-link">Noticias y Eventos</a></li>
+      <li><a href="#documentos" class="mobile-nav-link">Documentos Descargables</a></li>
+      <li><a href="#contacto" class="mobile-nav-link" style="color: var(--clr-terracotta);">Contáctenos / PQRS</a></li>
+    </ul>
+    <div style="margin-top: auto; padding-top: 2rem; font-size: 0.8rem; color: var(--clr-muted);">
+      Institución Educativa Municipal Montessori<br>
+      Pitalito, Huila, Colombia.
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       2. HERO CAROUSEL
+       ========================================================================== -->
+  <section class="hero-carousel">
+    <!-- Slide 1: World's Best School Award -->
+    <div class="carousel-slide active">
+      <img src="assets/images/hero_award.jpg" alt="Reconocimiento Mundial T4 Education" class="slide-img">
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="slide-tag">🏆 World's Best School Prize 2023</span>
+            <h1 class="slide-title">Ciencia Estudiantil que Transforma el Territorio Cafetero</h1>
+            <p class="slide-description">Galardonados como la Mejor Escuela del Mundo en Acción Ambiental por convertir los subproductos del café en soluciones sostenibles de economía circular.</p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#reconocimientos" class="btn btn-primary">Ver Reconocimientos</a>
+              <a href="#trayectoria" class="btn btn-light">Nuestra Historia</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2: Scientific Research Laboratory -->
+    <div class="carousel-slide">
+      <img src="assets/images/hero_lab.jpg" alt="Laboratorio de Investigación CafeLab" class="slide-img">
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="slide-tag">🔬 Investigación y Metodología STEM</span>
+            <h1 class="slide-title">Aulas que Generan Bioeconomía y Soluciones Reales</h1>
+            <p class="slide-description">Nuestros estudiantes analizan mucílago, pulpa y cascarilla de café en laboratorios de última generación con la dotación del Gobierno de Corea del Sur.</p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#tecnologias" class="btn btn-secondary">Tecnologías CafeLab</a>
+              <a href="#contacto" class="btn btn-light">Conoce el Proyecto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3: Sustainable Coffee Plantation in Pitalito Huila -->
+    <div class="carousel-slide">
+      <img src="assets/images/hero_farm.jpg" alt="Finca Cafetera Sostenible en Pitalito" class="slide-img">
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="slide-tag">🌱 Sostenibilidad y Comunidad Rural</span>
+            <h1 class="slide-title">Innovación Educativa Abierta a la Comunidad Huilense</h1>
+            <p class="slide-description">Articulamos la educación secundaria con la producción cafetera local para descontaminar las fuentes hídricas de Pitalito y promover el desarrollo rural.</p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#proyectos" class="btn btn-primary">Explorar Proyectos</a>
+              <a href="#documentos" class="btn btn-light">Documentos PRAE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls & Indicators -->
+    <button class="carousel-btn carousel-btn-prev" id="carouselPrev" aria-label="Slide anterior">&larr;</button>
+    <button class="carousel-btn carousel-btn-next" id="carouselNext" aria-label="Slide siguiente">&rarr;</button>
+
+    <div class="carousel-dots">
+      <button class="dot active" aria-label="Ir a slide 1"></button>
+      <button class="dot" aria-label="Ir a slide 2"></button>
+      <button class="dot" aria-label="Ir a slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. ACCESOS RÁPIDOS & STATS BANNER
+       ========================================================================== -->
+  <section class="section quick-access-section">
+    <div class="container">
+      <div class="grid grid-3">
+        <!-- Card 1 -->
+        <div class="quick-card">
+          <div class="quick-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM3.82 9L12 4.53 20.18 9 12 13.47 3.82 9zM6 17v-3.87l6 3.27 6-3.27V17l-6 3.5L6 17z"/></svg>
+          </div>
+          <h3 class="quick-card-title">Trayectoria Institucional</h3>
+          <p>Desde 2017 consolidando un modelo pedagógico de inmersión, emprendimiento y transferencia ambiental en Pitalito.</p>
+          <a href="#trayectoria" class="quick-card-link">Conocer Trayectoria &rarr;</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="quick-card">
+          <div class="quick-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+          </div>
+          <h3 class="quick-card-title">Tecnologías e Innovación</h3>
+          <p>Transformación de residuos cafeteros en briquetas energéticas, bio-abonos y bebidas aromáticas sin químicos.</p>
+          <a href="#tecnologias" class="quick-card-link">Ver Innovaciones &rarr;</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="quick-card">
+          <div class="quick-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+          </div>
+          <h3 class="quick-card-title">Información de CafeLab</h3>
+          <p>Conozca nuestra Misión, Visión, principios PRAE y descargue los documentos institucionales oficiales.</p>
+          <a href="#mision-vision" class="quick-card-link">Información del Proyecto &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Stats Banner Counter -->
+      <div class="stats-banner">
+        <div class="grid grid-4">
+          <div class="stat-item">
+            <div class="stat-number" data-target="95" data-suffix="%">0%</div>
+            <div class="stat-label">Descontaminación por Subproductos</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="500" data-suffix="+">0+</div>
+            <div class="stat-label">Estudiantes Investigadores</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="1" data-suffix="er">0</div>
+            <div class="stat-label">Lugar Mundial T4 Environmental Action</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="2017" data-suffix="">0</div>
+            <div class="stat-label">Año de Fundación del PRAE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. RECONOCIMIENTOS Y PREMIOS
+       ========================================================================== -->
+  <section class="section" id="reconocimientos" style="background-color: var(--clr-cream-bg);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Impacto Institucional</span>
+        <h2 class="section-title">Reconocimientos Locales, Nacionales e Internacionales</h2>
+        <p class="section-description">El trabajo riguroso de la IEM Montessori Sede San Francisco ha sido exaltado por las organizaciones educativas más prestigiosas del mundo.</p>
+      </div>
+
+      <div class="awards-banner">
+        <div>
+          <span class="awards-badge-lg">🏆 Galardón Global 2023</span>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">World's Best School Prize for Environmental Action</h3>
+          <p>Otorgado por la organización internacional <strong>T4 Education</strong> en noviembre de 2023. Reconoce a la IEM Montessori como la mejor escuela del mundo por su liderazgo en investigación ambiental escolar, reintegración circular del 95% de la pulpa del café y transformación pedagógica del territorio en Pitalito, Huila.</p>
+
+          <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+            <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+              <span style="color: var(--clr-leaf-green); font-size: 1.2rem;">✔</span>
+              <div>
+                <strong>Moción de Condecoración del Congreso de la República:</strong> Exaltación oficial a los docentes líderes Ramón Majé y Jorge Andrés Lizcano por sus aportes a la educación pública colombiana.
+              </div>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+              <span style="color: var(--clr-leaf-green); font-size: 1.2rem;">✔</span>
+              <div>
+                <strong>Aula Integrada a las TIC (Corea del Sur):</strong> Dotación tecnológica valorada en $1.200 millones de pesos recibida por la excelencia del proyecto investigativo.
+              </div>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+              <span style="color: var(--clr-leaf-green); font-size: 1.2rem;">✔</span>
+              <div>
+                <strong>Premio Latinoamericano a la Innovación en Educ. Superior:</strong> Galardón en la categoría de Colegio Innovador y Transformador.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="awards-img-wrapper">
+          <img src="assets/images/hero_award.jpg" alt="Premiación World's Best School Prize">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. TRAYECTORIA (HISTORIA Y TIMELINE)
+       ========================================================================== -->
+  <section class="section" id="trayectoria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Línea del Tiempo</span>
+        <h2 class="section-title">Trayectoria de CafeLab Colombia (2017 - Presente)</h2>
+        <p class="section-description">Un recorrido continuo de aprendizaje, ciencia de contexto y resiliencia ambiental en la zona rural de Pitalito, Huila.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2017</span>
+            <h4>Nacimiento de la Iniciativa PRAE</h4>
+            <p>Los docentes Ramón Majé Floriano y Jorge Andrés Lizcano conciben CafeLab en la sede San Francisco para abordar la contaminación hídrica generada por vertimiento de mucílago de café.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2019</span>
+            <h4>Consolidación del Modelo en 3 Fases</h4>
+            <p>Se institucionaliza el método pedagógico articulado: Inmersión en el territorio, Transferencia de soluciones y Comunicación de resultados de bioeconomía.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2021</span>
+            <h4>Desarrollo de Bioproductos Estudiantiles</h4>
+            <p>Los semilleristas perfeccionan la producción de briquetas ecológicas, bioplásticos y té aromático a base de cascarilla de café sin conservantes químicos.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2023</span>
+            <h4>Ganadores "World's Best School Prize"</h4>
+            <p>Proclamación histórica por T4 Education como la Mejor Escuela del Mundo en Acción Ambiental y condecoración por el Congreso de la República de Colombia.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2024 - 2026</span>
+            <h4>Proyección Internacional y Aula TIC</h4>
+            <p>Inauguración del aula tecnológica donada por Corea del Sur y expansión del modelo CafeLab como referente de educación ambiental en América Latina.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. MISIÓN Y VISIÓN
+       ========================================================================== -->
+  <section class="section" id="mision-vision" style="background-color: var(--clr-cream-card);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Fundamentos Institucionales</span>
+        <h2 class="section-title">Misión y Visión de CafeLab Colombia</h2>
+        <p class="section-description">Nuestros pilares pedagógicos al servicio de la investigación escolar y el desarrollo sostenible.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="mission-card">
+          <span class="mission-tag">🌱 Nuestra Misión</span>
+          <h3 style="margin-bottom: 1rem;">Investigación para la Sostenibilidad Rural</h3>
+          <p>Formar niños, niñas y jóvenes investigadores en la Institución Educativa Municipal Montessori (Sede San Francisco) con capacidades críticas y científicas para transformar problemas socio-ambientales del contexto cafetero en soluciones sostenibles de economía circular, fortaleciendo el tejido social y ecológico de Pitalito.</p>
+        </div>
+
+        <div class="mission-card">
+          <span class="mission-tag">🔭 Nuestra Visión</span>
+          <h3 style="margin-bottom: 1rem;">Referente Global de Pedagogía Ambiental</h3>
+          <p>Para el año 2030, ser reconocidos internacionalmente como el modelo de Proyecto Ambiental Escolar (PRAE) líder en investigación aplicada a la bioeconomía rural, inspirando a instituciones educativas públicas de Colombia y el mundo a integrar la ciencia del contexto con la conservación ambiental.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. SÍMBOLOS E IDENTIDAD
+       ========================================================================== -->
+  <section class="section" id="simbolos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Identidad PRAE</span>
+        <h2 class="section-title">Símbolos e Valores de CafeLab</h2>
+        <p class="section-description">Elementos que representan nuestra mística de trabajo colectivo, respeto por la tierra huilense y curiosidad científica.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div style="background:var(--clr-white); padding:2rem; border-radius:var(--radius-md); border:1px solid var(--clr-border);">
+          <div style="font-size:2.2rem; margin-bottom:0.8rem;">☕</div>
+          <h3>El Grano de Café Consciente</h3>
+          <p>Simboliza el origen de la identidad del Huila y la oportunidad de transformar los residuos agrícolas en riqueza sostenible mediante la investigación estudiantil.</p>
+        </div>
+
+        <div style="background:var(--clr-white); padding:2rem; border-radius:var(--radius-md); border:1px solid var(--clr-border);">
+          <div style="font-size:2.2rem; margin-bottom:0.8rem;">🧪</div>
+          <h3>El Tubo de Ensayo Verde</h3>
+          <p>Representa el rigor científico, la curiosidad de los niños investigadores y la tecnología al servicio de la conservación de los ríos de Pitalito.</p>
+        </div>
+
+        <div style="background:var(--clr-white); padding:2rem; border-radius:var(--radius-md); border:1px solid var(--clr-border);">
+          <div style="font-size:2.2rem; margin-bottom:0.8rem;">♻️</div>
+          <h3>El Círculo de Economía Circular</h3>
+          <p>Refleja nuestra promesa de basura cero en el beneficio del café: nada se desecha, todo se reincorpora al ciclo productivo y pedagógico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. TECNOLOGÍAS Y PROYECTOS (Interactive Tabs)
+       ========================================================================== -->
+  <section class="section" id="tecnologias" style="background-color: var(--clr-cream-bg);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Innovación y Bioeconomía</span>
+        <h2 class="section-title">Tecnologías Desarrolladas en CafeLab</h2>
+        <p class="section-description">Productos y soluciones científicas creadas por estudiantes para resolver problemas reales del campo cafetero.</p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="project-tabs">
+        <button class="tab-btn active" data-tab="tab-briquetas">🔥 Briquetas Ecológicas</button>
+        <button class="tab-btn" data-tab="tab-infusiones">🍵 Infusiones de Pulpa</button>
+        <button class="tab-btn" data-tab="tab-bioabonos">🌱 Bioabonos Orgánicos</button>
+        <button class="tab-btn" data-tab="tab-arte">🎨 Arte y Pinturas Eco</button>
+        <button class="tab-btn" data-tab="tab-aulatic">💻 Aula TIC Corea del Sur</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="tab-panel active grid grid-2" id="tab-briquetas">
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-green" style="margin-bottom:0.8rem;">Energía Renovable</span>
+            <h3>Briquetas Ecológicas de Pulpa Seca</h3>
+            <p>Utilizando pulpa de café deshidratada y compactada mediante prensas artesanales diseñadas por los estudiantes, se generan fuentes de calor eficiente para sustituir la madera en estufas rurales, evitando la deforestación de bosques nativos.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-gold" style="margin-bottom:0.8rem;">Alto Poder Calorífico</span>
+            <h3>Reducción de Huella de Carbono</h3>
+            <p>Las briquetas reducen hasta en un 80% las emisiones de humo comparadas con la leña tradicional, mejorando la salud respiratoria de las familias campesinas en la zona de San Francisco.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel grid grid-2" id="tab-infusiones">
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-green" style="margin-bottom:0.8rem;">Bebida Sostenible</span>
+            <h3>Té e Infusiones de Cascarilla de Café</h3>
+            <p>Procesamiento higiénico de la cáscara del fruto de café para crear bebidas aromáticas ricas en antioxidantes y cafeína natural. Una alternativa gastronómica que otorga valor agregado al productor.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel grid grid-2" id="tab-bioabonos">
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-green" style="margin-bottom:0.8rem;">Suelo Vivo</span>
+            <h3>Abonos Orgánicos por Lombricultivo</h3>
+            <p>Degradación controlada del mucílago y pulpa mediante lombriz roja californiana para enriquecer los suelos agrícolas sin necesidad de fertilizantes químicos sintéticos.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel grid grid-2" id="tab-arte">
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-gold" style="margin-bottom:0.8rem;">Expresión Cultural</span>
+            <h3>Pigmentos Naturales para Obras Pictóricas</h3>
+            <p>Extracción de tintas y colorantes vegetales a partir de mucílago concentrado, usados por los niños de la institución para crear pinturas artísticas que reflejan la cultura cafetera.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel grid grid-2" id="tab-aulatic">
+        <div class="project-card">
+          <div class="project-card-body">
+            <span class="badge badge-green" style="margin-bottom:0.8rem;">Dotación $1.200M COP</span>
+            <h3>Laboratorio de Innovación Digital TIC</h3>
+            <p>Espacio equipado con impresoras 3D, sensores ambientales, computadores de alto rendimiento y microscopios de precisión donados por el Gobierno de Corea del Sur.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. NOTICIAS / BLOG
+       ========================================================================== -->
+  <section class="section" id="noticias">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Actualidad e Investigaciones</span>
+        <h2 class="section-title">Últimas Noticias y Artículos</h2>
+        <p class="section-description">Manténgase informado sobre los avances científicos, premios y actividades del programa CafeLab.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Article Card 1 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_award.jpg" alt="Premio T4 Education">
+            <span class="news-date-badge">15 Nov 2023</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-gold" style="margin-bottom:0.5rem; width:fit-content;">Premios</span>
+            <h3 class="news-title">CafeLab Colombia galardonado como "Mejor Escuela del Mundo 2023"</h3>
+            <p class="news-excerpt">El jurado internacional de T4 Education premió a la IEM Montessori de Pitalito por su impacto en la reducción de residuos del café...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-1" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+
+        <!-- Article Card 2 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_lab.jpg" alt="Laboratorio de investigación">
+            <span class="news-date-badge">28 Feb 2024</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-green" style="margin-bottom:0.5rem; width:fit-content;">Investigación</span>
+            <h3 class="news-title">Investigan conversión de pulpa de café en briquetas energéticas</h3>
+            <p class="news-excerpt">El semillero científico escolar desarrolló un proceso de densificación de pulpa deshidratada para sustituir la leña rural...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-2" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+
+        <!-- Article Card 3 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_farm.jpg" alt="Dotación Aula TIC Corea">
+            <span class="news-date-badge">10 May 2024</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-green" style="margin-bottom:0.5rem; width:fit-content;">Educación</span>
+            <h3 class="news-title">Corea del Sur dota Aula Integrada TIC a la IEM Montessori</h3>
+            <p class="news-excerpt">Una inversión tecnológica superior a los $1.200 millones fortalece el modelo STEM y la investigación en bioeconomía...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-3" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. DOCUMENTOS DESCARGABLES
+       ========================================================================== -->
+  <section class="section" id="documentos" style="background-color: var(--clr-cream-card);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Transparencia e Institucionalidad</span>
+        <h2 class="section-title">Documentos Descargables</h2>
+        <p class="section-description">Consulte las guías pedagógicas, informes de gestión PRAE y reglamentos institucionales oficiales.</p>
+      </div>
+
+      <div class="grid grid-2" style="max-width: 900px; margin: 0 auto;">
+        <div class="doc-item">
+          <div class="doc-info">
+            <div class="doc-icon">PDF</div>
+            <div>
+              <div class="doc-name">Manual de Convivencia IEM Montessori</div>
+              <div class="doc-meta">Documento Institucional Oficial • 2.4 MB</div>
+            </div>
+          </div>
+          <a href="assets/docs/Manual_de_Convivencia_IEM_Montessori.pdf" download class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Descargar</a>
+        </div>
+
+        <div class="doc-item">
+          <div class="doc-info">
+            <div class="doc-icon">PDF</div>
+            <div>
+              <div class="doc-name">Proyecto Ambiental Escolar PRAE 2024</div>
+              <div class="doc-meta">Informe Metodológico CafeLab • 4.1 MB</div>
+            </div>
+          </div>
+          <a href="assets/docs/Proyecto_PRAE_CafeLab_2024.pdf" download class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Descargar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       11. FORMULARIO DE CONTACTO Y VENTANILLA PQRS
+       ========================================================================== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Comunicación Directa</span>
+        <h2 class="section-title">Contáctenos y Ventanilla PQRS</h2>
+        <p class="section-description">Envíenos sus consultas académicas, solicitudes de pasantía, visitas guiadas o peticiones institucionales.</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items: start;">
+        <!-- Form 1: General Inquiries -->
+        <div class="form-box">
+          <h3 style="margin-bottom: 0.4rem;">Contacto General y Admisiones</h3>
+          <p style="font-size:0.9rem; margin-bottom:1.5rem;">Formulario de atención a la comunidad y alianzas académicas.</p>
+          
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="contactName">Nombre Completo *</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Ej. María Fernanda Gómez" required>
+              <span class="form-error-msg">Por favor ingrese su nombre completo.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Correo Electrónico *</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="ejemplo@correo.com" required>
+              <span class="form-error-msg">Por favor ingrese un correo válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactPhone">Teléfono de Contacto</label>
+              <input type="tel" id="contactPhone" class="form-control" placeholder="+57 300 000 0000">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Asunto *</label>
+              <select id="contactSubject" class="form-control" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Admisiones">Información de Admisiones</option>
+                <option value="Visita">Visita Pedagógica al CafeLab</option>
+                <option value="Pasantia">Investigación y Alianzas</option>
+                <option value="Otro">Otro Asunto</option>
+              </select>
+              <span class="form-error-msg">Por favor seleccione un asunto.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Mensaje *</label>
+              <textarea id="contactMessage" class="form-control" rows="4" placeholder="Escriba su mensaje detallado aquí..." required></textarea>
+              <span class="form-error-msg">El mensaje no puede estar vacío.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Enviar Mensaje de Contacto</button>
+          </form>
+        </div>
+
+        <!-- Form 2: Official PQRS -->
+        <div class="form-box" id="pqrs" style="border-top: 4px solid var(--clr-leaf-green);">
+          <h3 style="margin-bottom: 0.4rem;">Ventanilla Única PQRS</h3>
+          <p style="font-size:0.9rem; margin-bottom:1.5rem;">Peticiones, Quejas, Reclamos y Sugerencias institucionales.</p>
+          
+          <form id="pqrsForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="pqrsType">Tipo de Solicitud *</label>
+              <select id="pqrsType" class="form-control" required>
+                <option value="">Seleccione el tipo</option>
+                <option value="Peticion">Petición</option>
+                <option value="Queja">Queja</option>
+                <option value="Reclamo">Reclamo</option>
+                <option value="Sugerencia">Sugerencia</option>
+              </select>
+              <span class="form-error-msg">Seleccione un tipo de solicitud.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pqrsName">Nombre del Solicitante *</label>
+              <input type="text" id="pqrsName" class="form-control" placeholder="Nombre completo" required>
+              <span class="form-error-msg">Ingrese su nombre.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pqrsDoc">Documento de Identidad *</label>
+              <input type="text" id="pqrsDoc" class="form-control" placeholder="C.C. o C.E. Número" required>
+              <span class="form-error-msg">Ingrese su número de identificación.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pqrsEmail">Correo Electrónico de Notificación *</label>
+              <input type="email" id="pqrsEmail" class="form-control" placeholder="correo@notificacion.com" required>
+              <span class="form-error-msg">Ingrese un correo de notificación válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pqrsMessage">Descripción Detallada *</label>
+              <textarea id="pqrsMessage" class="form-control" rows="3" placeholder="Describa los hechos de forma clara..." required></textarea>
+              <span class="form-error-msg">La descripción es obligatoria.</span>
+            </div>
+
+            <div class="form-group" style="display:flex; gap:0.5rem; align-items:flex-start;">
+              <input type="checkbox" id="pqrsConsent" class="form-check-input" required style="margin-top:0.3rem;">
+              <label for="pqrsConsent" style="font-size:0.8rem; color:var(--clr-muted);">
+                Acepto la <a href="#contacto" style="text-decoration:underline;">Política de Tratamiento de Datos Personales</a> Ley 1581 de 2012.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-secondary" style="width:100%;">Radicar PQRS Institucional</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       12. FOOTER COMPLETO CON GOOGLE MAPS
+       ========================================================================== -->
+  <footer class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Institutional info -->
+        <div>
+          <div style="display:flex; align-items:center; gap:0.8rem; margin-bottom:1rem;">
+            <div class="logo-badge-icon">CL</div>
+            <div>
+              <div class="logo-title" style="color:var(--clr-white); font-size:1.2rem;">CafeLab Colombia</div>
+              <div class="logo-subtitle">IEM Montessori • Sede San Francisco</div>
+            </div>
+          </div>
+          <p style="color: rgba(255,255,255,0.7); font-size:0.88rem; margin-bottom:1.2rem;">
+            Proyecto Ambiental Escolar (PRAE) institucional de investigación científica, economía circular y educación ambiental en Pitalito, Huila, Colombia.
+          </p>
+          <div style="font-size:0.82rem; color:rgba(255,255,255,0.5);">
+            NIT Institucional: 891.180.245-1<br>
+            Licencia de Funcionamiento: Res. 4521 de MinEducación Colombia (Placeholder).
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Links de Interés</h4>
+          <ul class="footer-links-list">
+            <li><a href="#trayectoria" class="footer-link">Trayectoria PRAE</a></li>
+            <li><a href="#mision-vision" class="footer-link">Misión y Visión</a></li>
+            <li><a href="#tecnologias" class="footer-link">Tecnologías e Innovación</a></li>
+            <li><a href="#proyectos" class="footer-link">Semilleros de Investigación</a></li>
+            <li><a href="#noticias" class="footer-link">Noticias y Galería</a></li>
+            <li><a href="#documentos" class="footer-link">Manual de Convivencia</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Legal & Institutional -->
+        <div>
+          <h4 class="footer-col-title">Gestión y Políticas</h4>
+          <ul class="footer-links-list">
+            <li><a href="#pqrs" class="footer-link">Formulario PQRS</a></li>
+            <li><a href="#contacto" class="footer-link">Línea de Admisiones</a></li>
+            <li><a href="#contacto" class="footer-link">Cartera Institucional</a></li>
+            <li><a href="#documentos" class="footer-link">Protección de Datos</a></li>
+            <li><a href="#contacto" class="footer-link">Trabaja con Nosotros</a></li>
+          </ul>
+          <div class="social-icons-row">
+            <a href="#" class="social-btn" aria-label="Facebook">FB</a>
+            <a href="#" class="social-btn" aria-label="YouTube">YT</a>
+            <a href="#" class="social-btn" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Location Map -->
+        <div>
+          <h4 class="footer-col-title">Ubicación Pitalito, Huila</h4>
+          <p style="font-size:0.85rem; color:rgba(255,255,255,0.7); margin-bottom:0.5rem;">
+            Sede San Francisco, Vereda San Francisco, Municipio de Pitalito, Huila.
+          </p>
+          <div class="map-container">
+            <!-- Embedded Google Maps Frame for Pitalito Huila -->
+            <iframe title="Ubicación IEM Montessori Pitalito Huila" src="https://maps.google.com/maps?q=Pitalito%20Huila%20Colombia&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 CafeLab Colombia - Institución Educativa Municipal Montessori (Sede San Francisco). Todos los derechos reservados.
+        </div>
+        <div>
+          Desarrollado con tono institucional y pedagógico para el Valle de Laboyos, Pitalito, Huila.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/news-filter.js"></script>
+</body>
+</html>

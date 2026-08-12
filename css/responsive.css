@@ -1,0 +1,143 @@
+/* ==========================================================================
+   CAFELAB COLOMBIA - MEDIA QUERIES & RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+/* --- TABLETS & SMALL DESKTOPS (<= 1024px) --- */
+@media (max-width: 1024px) {
+  .nav-menu {
+    display: none;
+  }
+  
+  .hamburger-toggle {
+    display: block;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .awards-banner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem;
+  }
+
+  .awards-img-wrapper img {
+    height: 300px;
+  }
+}
+
+/* --- MOBILE LANDSCAPE & SMALL TABLETS (<= 768px) --- */
+@media (max-width: 768px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .top-bar-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .top-info-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .hero-carousel {
+    height: 65vh;
+    min-height: 440px;
+  }
+
+  .slide-caption {
+    padding: 1rem 0;
+  }
+
+  .slide-title {
+    font-size: 1.9rem;
+  }
+
+  .slide-description {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .carousel-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .carousel-btn-prev { left: 0.8rem; }
+  .carousel-btn-next { right: 0.8rem; }
+
+  /* Timeline mobile conversion */
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding-left: 3rem !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+  }
+
+  .timeline-item:nth-child(even) {
+    left: 0;
+  }
+
+  .timeline-dot {
+    left: 10px !important;
+    right: auto !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .modal-content {
+    padding: 1.8rem;
+  }
+}
+
+/* --- SMALL MOBILE (<= 480px) --- */
+@media (max-width: 480px) {
+  .container {
+    width: 94%;
+    padding: 0 0.5rem;
+  }
+
+  .quick-card {
+    padding: 1.5rem;
+  }
+
+  .stats-banner {
+    padding: 2rem 1rem;
+  }
+
+  .stat-number {
+    font-size: 2.2rem;
+  }
+
+  .project-tabs {
+    flex-direction: column;
+  }
+
+  .tab-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .doc-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

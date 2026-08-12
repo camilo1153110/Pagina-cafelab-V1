@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y PQRS | CafeLab Colombia - IEM Montessori</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Bar & Header -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info-list">
+        <div class="top-info-item">📍 Vereda San Francisco, Pitalito, Huila</div>
+        <div class="top-info-item">✉️ cafelab@iemmontessori.edu.co</div>
+      </div>
+      <a href="#pqrs" class="top-link-btn">Ventanilla PQRS &rarr;</a>
+    </div>
+  </div>
+
+  <header class="header-main">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-badge-icon">CL</div>
+        <div class="logo-text-wrapper">
+          <span class="logo-title">CafeLab Colombia</span>
+          <span class="logo-subtitle">Contacto e Institucional</span>
+        </div>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="index.html#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="index.html#documentos" class="nav-link">Documentos</a>
+        <a href="noticias.html" class="nav-link">Noticias</a>
+        <a href="contacto.html" class="nav-btn-highlight">Contacto / PQRS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Header -->
+  <section class="section" style="background: linear-gradient(135deg, var(--clr-espresso), var(--clr-roast)); color: var(--clr-white); padding: 4rem 0;">
+    <div class="container text-center" style="text-align: center;">
+      <span class="section-subtitle" style="background-color: rgba(255,255,255,0.15); color: var(--clr-gold);">Atención a la Comunidad</span>
+      <h1 style="color: var(--clr-white); margin-top: 0.5rem;">Canales Directos de Atención y PQRS</h1>
+      <p style="color: rgba(255,255,255,0.8); max-width: 650px; margin: 1rem auto 0 auto;">
+        Institución Educativa Municipal Montessori • Sede San Francisco, Pitalito, Huila.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Forms Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: start;">
+        <!-- Contact Form -->
+        <div class="form-box">
+          <h3>Contacto General y Admisiones</h3>
+          <p style="font-size:0.9rem; margin-bottom:1.5rem;">Respuesta en un plazo máximo de 24 a 48 horas hábiles.</p>
+          
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="contactName">Nombre Completo *</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Nombre completo" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Correo Electrónico *</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="correo@ejemplo.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Asunto *</label>
+              <select id="contactSubject" class="form-control" required>
+                <option value="">Seleccione opción</option>
+                <option value="Admisiones">Admisiones y Cupos</option>
+                <option value="Visita">Visita Pedagógica</option>
+                <option value="Investigacion">Investigación / Alianza</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Mensaje *</label>
+              <textarea id="contactMessage" class="form-control" rows="4" placeholder="Escriba su mensaje..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Enviar Mensaje</button>
+          </form>
+        </div>
+
+        <!-- PQRS Form -->
+        <div class="form-box" id="pqrs" style="border-top: 4px solid var(--clr-leaf-green);">
+          <h3>Ventanilla Única PQRS</h3>
+          <p style="font-size:0.9rem; margin-bottom:1.5rem;">Peticiones, Quejas, Reclamos y Sugerencias Oficiales.</p>
+          
+          <form id="pqrsForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="pqrsType">Tipo de Solicitud *</label>
+              <select id="pqrsType" class="form-control" required>
+                <option value="">Seleccione tipo</option>
+                <option value="Peticion">Petición</option>
+                <option value="Queja">Queja</option>
+                <option value="Reclamo">Reclamo</option>
+                <option value="Sugerencia">Sugerencia</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pqrsName">Nombre Solicitante *</label>
+              <input type="text" id="pqrsName" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pqrsDoc">No. Identificación *</label>
+              <input type="text" id="pqrsDoc" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pqrsEmail">Correo de Notificación *</label>
+              <input type="email" id="pqrsEmail" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pqrsMessage">Descripción *</label>
+              <textarea id="pqrsMessage" class="form-control" rows="3" required></textarea>
+            </div>
+            <div class="form-group" style="display:flex; gap:0.5rem;">
+              <input type="checkbox" id="pqrsConsent" required style="margin-top:0.3rem;">
+              <label for="pqrsConsent" style="font-size:0.8rem; color:var(--clr-muted);">
+                Acepto la Política de Protección de Datos (Ley 1581 de 2012).
+              </label>
+            </div>
+            <button type="submit" class="btn btn-secondary" style="width:100%;">Radicar PQRS</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="section" style="background-color: var(--clr-cream-card);">
+    <div class="container">
+      <h3 style="margin-bottom:1rem; text-align:center;">Ubicación de la Sede San Francisco - Pitalito</h3>
+      <div class="map-container" style="height: 350px;">
+        <iframe title="Mapa Pitalito Huila" src="https://maps.google.com/maps?q=Pitalito%20Huila%20Colombia&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-main" style="padding-top: 3rem;">
+    <div class="container footer-bottom">
+      <div>&copy; 2026 CafeLab Colombia - IEM Montessori (Pitalito, Huila).</div>
+      <a href="index.html" class="footer-link">Regresar al Inicio</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

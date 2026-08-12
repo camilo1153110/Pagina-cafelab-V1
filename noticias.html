@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias e Investigaciones | CafeLab Colombia - IEM Montessori</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Bar & Header -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info-list">
+        <div class="top-info-item">📍 Vereda San Francisco, Pitalito, Huila</div>
+        <div class="top-info-item">✉️ cafelab@iemmontessori.edu.co</div>
+      </div>
+      <a href="index.html#pqrs" class="top-link-btn">Ventanilla PQRS &rarr;</a>
+    </div>
+  </div>
+
+  <header class="header-main">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-badge-icon">CL</div>
+        <div class="logo-text-wrapper">
+          <span class="logo-title">CafeLab Colombia</span>
+          <span class="logo-subtitle">Portal de Noticias</span>
+        </div>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="index.html#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="index.html#tecnologias" class="nav-link">Tecnologías</a>
+        <a href="noticias.html" class="nav-link active">Noticias</a>
+        <a href="contacto.html" class="nav-btn-highlight">Contacto / PQRS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Banner Header -->
+  <section class="section" style="background: linear-gradient(135deg, var(--clr-espresso), var(--clr-roast)); color: var(--clr-white); padding: 4rem 0;">
+    <div class="container text-center" style="text-align: center;">
+      <span class="section-subtitle" style="background-color: rgba(255,255,255,0.15); color: var(--clr-gold);">Boletín Informativo</span>
+      <h1 style="color: var(--clr-white); margin-top: 0.5rem;">Noticias, Reconocimientos e Investigaciones</h1>
+      <p style="color: rgba(255,255,255,0.8); max-width: 650px; margin: 1rem auto 0 auto;">
+        Descubra los últimos acontecimientos del proyecto CafeLab en la IEM Montessori Sede San Francisco en Pitalito, Huila.
+      </p>
+    </div>
+  </section>
+
+  <!-- News List Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        <!-- Card 1 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_award.jpg" alt="Premio World Best School">
+            <span class="news-date-badge">15 Nov 2023</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-gold" style="margin-bottom:0.5rem; width:fit-content;">Premios Internacionales</span>
+            <h3 class="news-title">CafeLab Colombia galardonado como "Mejor Escuela del Mundo 2023"</h3>
+            <p class="news-excerpt">El jurado internacional de T4 Education premió a la IEM Montessori de Pitalito por su impacto en la reducción de residuos del café...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-1" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_lab.jpg" alt="Laboratorio CafeLab">
+            <span class="news-date-badge">28 Feb 2024</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-green" style="margin-bottom:0.5rem; width:fit-content;">Investigación STEM</span>
+            <h3 class="news-title">Investigan conversión de pulpa de café en briquetas energéticas</h3>
+            <p class="news-excerpt">El semillero científico escolar desarrolló un proceso de densificación de pulpa deshidratada para sustituir la leña rural...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-2" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="news-card">
+          <div class="news-img-holder">
+            <img src="assets/images/hero_farm.jpg" alt="Aula TIC Corea">
+            <span class="news-date-badge">10 May 2024</span>
+          </div>
+          <div class="news-body">
+            <span class="badge badge-green" style="margin-bottom:0.5rem; width:fit-content;">Educación y TIC</span>
+            <h3 class="news-title">Corea del Sur dota Aula Integrada TIC a la IEM Montessori</h3>
+            <p class="news-excerpt">Una inversión tecnológica superior a los $1.200 millones fortalece el modelo STEM y la investigación en bioeconomía...</p>
+            <button class="btn btn-outline js-read-news" data-id="noticia-3" style="width:100%;">Leer artículo completo &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-main" style="padding-top: 3rem;">
+    <div class="container footer-bottom">
+      <div>&copy; 2026 CafeLab Colombia - IEM Montessori (Pitalito, Huila).</div>
+      <a href="index.html" class="footer-link">Regresar al Inicio</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/news-filter.js"></script>
+</body>
+</html>
